@@ -227,7 +227,7 @@
           <rect
                         x="0"
                         y="12"
-                        width="170.21214155888634"
+                        width="170.15155123776444"
                         height="4"
                         fill="#f1e05a"
                         rx="2"
@@ -235,7 +235,7 @@
             <animate
                             attributeName="width"
                             from="0"
-                            to="170.21214155888634"
+                            to="170.15155123776444"
                             dur="1s"
                             fill="freeze"
                             calcMode="spline"
@@ -260,7 +260,7 @@
           <rect
                         x="0"
                         y="12"
-                        width="56.09226636142736"
+                        width="56.07229922864724"
                         height="4"
                         fill="#3178c6"
                         rx="2"
@@ -268,7 +268,7 @@
             <animate
                             attributeName="width"
                             from="0"
-                            to="56.09226636142736"
+                            to="56.07229922864724"
                             dur="1s"
                             fill="freeze"
                             calcMode="spline"
@@ -293,7 +293,7 @@
           <rect
                         x="0"
                         y="12"
-                        width="25.717671512634254"
+                        width="25.708516807445854"
                         height="4"
                         fill="#e34c26"
                         rx="2"
@@ -301,7 +301,7 @@
             <animate
                             attributeName="width"
                             from="0"
-                            to="25.717671512634254"
+                            to="25.708516807445854"
                             dur="1s"
                             fill="freeze"
                             calcMode="spline"
@@ -326,7 +326,7 @@
           <rect
                         x="0"
                         y="12"
-                        width="17.10744156626528"
+                        width="17.1013518398299"
                         height="4"
                         fill="#7355dd"
                         rx="2"
@@ -334,7 +334,7 @@
             <animate
                             attributeName="width"
                             from="0"
-                            to="17.10744156626528"
+                            to="17.1013518398299"
                             dur="1s"
                             fill="freeze"
                             calcMode="spline"

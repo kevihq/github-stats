@@ -10,27 +10,27 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percentage": 56.737380519628786
+      "percentage": 56.71718374592148
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percentage": 18.69742212047579
+      "percentage": 18.69076640954908
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percentage": 8.572557170878085
+      "percentage": 8.569505602481952
     },
     {
       "name": "C#",
       "color": "#7355dd",
-      "percentage": 5.702480522088427
+      "percentage": 5.700450613276633
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "percentage": 2.089954305882232
+      "percentage": 2.0892103460133074
     }
   ]
 }
